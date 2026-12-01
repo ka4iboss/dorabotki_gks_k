@@ -1028,8 +1028,13 @@
 			+ ГКСИ_ЭкранироватьГипертекст(Колонка) + "</th>";
 	КонецЦикла;
 
+	// Шрифт таблицы - Arial, а не Tahoma: у Tahoma нет курсивного начертания,
+	// и поле HTML-документа 1С синтезирует жирный курсив (вложенные <strong><i>
+	// в описаниях шагов), из-за чего текст в ячейках отображался «кракозябрами»
+	// (двойная отрисовка со сдвигом). Arial содержит настоящие Italic/Bold Italic,
+	// поэтому начертания не синтезируются - так же, как в форме элемента.
 	Возврат
-		"<table style=""border-collapse:collapse; width:100%; font-family:Tahoma; font-size:9pt;"">
+		"<table style=""border-collapse:collapse; width:100%; font-family:Arial, sans-serif; font-size:9pt;"">
 		|<thead><tr>" + Шапка + "</tr></thead>
 		|<tbody>";
 
