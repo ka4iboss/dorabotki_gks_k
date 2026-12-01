@@ -661,6 +661,10 @@
           <dataPath xsi:type="form:DataPath">
             <segments>ШагиИнструкции.НеСогласовано</segments>
           </dataPath>
+          <handlers>
+            <event>OnChange</event>
+            <name>КолонкаНеСогласованоПриИзменении</name>
+          </handlers>
           <extendedTooltip>
             <name>КолонкаНеСогласованоРасширеннаяПодсказка</name>
             <id>72</id>
@@ -862,6 +866,40 @@
           <showTitle>true</showTitle>
           <throughAlign>Auto</throughAlign>
           <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПодсказкаПоШагам</name>
+        <id>77</id>
+        <title>
+          <key>ru</key>
+          <value>Отметка группы означает несогласие со всей группой и всеми вложенными шагами; отдельный шаг можно снять.</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПодсказкаПоШагамРасширеннаяПодсказка</name>
+          <id>79</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПодсказкаПоШагамКонтекстноеМеню</name>
+          <id>78</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
         </extInfo>
       </items>
       <visible>true</visible>
