@@ -274,10 +274,20 @@
 	// сценариев. Карта ссылок приходит из ГКСИ_СсылкиСценариев и кладётся в
 	// window.__gksiLinks. Разбор синтаксиса полностью повторяет серверную
 	// функцию ГКСИ_СсылкиСценариев.ПодставитьСсылкиВТекст, включая пропуск
-	// картинок ![[...]] и разметку ссылки (порядок атрибутов class, href,
-	// data-gksi-anchor важен: на него опирается альбом процессов).
+	// картинок ![[...]], нормализацию цели по "[[#Заголовок]]" и разметку
+	// ссылки (порядок атрибутов class, href, data-gksi-anchor важен: на него
+	// опирается альбом процессов).
 	СтрокиJS.Добавить("var gksiLinkBrokenTemplate = '" + ТекстБитойСсылки + "';");
 	СтрокиJS.Добавить("function gksiEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/""/g,'&quot;'); }");
+	// Повторяет ГКСИ_СсылкиСценариев.НормализоватьЦельСсылки: "[[#Заголовок]]"
+	// и "[[Документ#Заголовок]]" ссылаются на заголовок, символ "#" в имя узла
+	// не входит.
+	СтрокиJS.Добавить("function gksiNormalizeLinkTarget(s){");
+	СтрокиJS.Добавить("  var t = String(s).replace(/^\s+|\s+$/g, '');");
+	СтрокиJS.Добавить("  var h = t.indexOf('#');");
+	СтрокиJS.Добавить("  if (h >= 0) t = t.substring(h + 1).replace(/^\s+|\s+$/g, '');");
+	СтрокиJS.Добавить("  return t;");
+	СтрокиJS.Добавить("}");
 	СтрокиJS.Добавить("function gksiPreprocessLinks(text){");
 	СтрокиJS.Добавить("  try {");
 	СтрокиJS.Добавить("    var L = window.__gksiLinks;");
@@ -310,7 +320,8 @@
 	СтрокиJS.Добавить("        out += text.substring(pos, close + 2); pos = close + 2; continue;");
 	СтрокиJS.Добавить("      }");
 	СтрокиJS.Добавить("      var parts = inner.split('|');");
-	СтрокиJS.Добавить("      var target = parts[0].replace(/^\s+|\s+$/g, '');");
+	СтрокиJS.Добавить("      var target = gksiNormalizeLinkTarget(parts[0]);");
+	СтрокиJS.Добавить("      if (target === '') target = parts[0].replace(/^\s+|\s+$/g, '');");
 	СтрокиJS.Добавить("      var label = parts.length > 1 ? parts[1].replace(/^\s+|\s+$/g, '') : target;");
 	СтрокиJS.Добавить("      if (label === '') label = target;");
 	СтрокиJS.Добавить("      out += text.substring(pos, open);");
