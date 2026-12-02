@@ -432,7 +432,6 @@
     <verticalScrollBar>AutoUse</verticalScrollBar>
     <horizontalLines>true</horizontalLines>
     <verticalLines>true</verticalLines>
-    <useAlternationRowColor>true</useAlternationRowColor>
     <autoInsertNewRow>true</autoInsertNewRow>
     <searchOnInput>Auto</searchOnInput>
     <initialListView>Auto</initialListView>
@@ -637,6 +636,35 @@
       <picture xsi:type="core:PictureRef">
         <picture>StdPicture.ActivateTask</picture>
       </picture>
+      <representationInContextMenu>Auto</representationInContextMenu>
+    </items>
+    <items xsi:type="form:Button">
+      <name>ГКСИ_ВыделитьВНовуюИнструкцию</name>
+      <id>236</id>
+      <title>
+        <key>ru</key>
+        <value>Выделить в новую инструкцию</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <extendedTooltip>
+        <name>ФормаГКСИ_ВыделитьВНовуюИнструкциюРасширеннаяПодсказка</name>
+        <id>237</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <commandName>Form.Command.ГКСИ_ВыделитьВНовуюИнструкцию</commandName>
+      <representation>Auto</representation>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <placementArea>UserCmds</placementArea>
       <representationInContextMenu>Auto</representationInContextMenu>
     </items>
     <horizontalAlign>Left</horizontalAlign>
@@ -919,6 +947,22 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>ГКСИ_ОтправитьНаСогласование</name>
+      </handler>
+    </action>
+  </formCommands>
+  <formCommands>
+    <name>ГКСИ_ВыделитьВНовуюИнструкцию</name>
+    <title>
+      <key>ru</key>
+      <value>Выделить в новую инструкцию</value>
+    </title>
+    <id>8</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ГКСИ_ВыделитьВНовуюИнструкцию</name>
       </handler>
     </action>
   </formCommands>
