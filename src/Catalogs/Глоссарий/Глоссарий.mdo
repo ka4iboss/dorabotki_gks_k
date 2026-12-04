@@ -22,4 +22,12 @@
       <form>Extended</form>
     </extension>
   </forms>
+  <forms uuid="b259d2e7-9c5e-4615-8d03-9930454d8e6b" extendedConfigurationObject="9ef86359-9345-4ff1-a927-e62c37280ea6">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
 </mdclass:Catalog>
