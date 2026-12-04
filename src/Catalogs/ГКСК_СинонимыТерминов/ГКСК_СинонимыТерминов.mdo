@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b54b56b9-85c2-46a3-9531-05b18a49ab84">
+  <producedTypes>
+    <objectType typeId="998ea155-656b-4ebc-80c5-0debee99c636" valueTypeId="50d0f7ef-0958-488c-9872-dcd891211f1b"/>
+    <refType typeId="c6cc72b0-981e-4b8a-a280-29905999ef96" valueTypeId="406062d6-fb65-4eb6-827f-4a91e98e1dd6"/>
+    <selectionType typeId="5df56bb2-1624-4aac-85e9-c908c99b0d3a" valueTypeId="1cf01aee-e517-457d-8ec5-f45fb4e2f56f"/>
+    <listType typeId="d8ecc191-bcde-40ed-8a66-2d51cf809281" valueTypeId="c3976b91-32e9-4cec-bcf1-a7e1a4eae2c6"/>
+    <managerType typeId="9b5394d7-9417-42ae-bf08-a29329f6372b" valueTypeId="8ceeecfb-2163-410a-bae0-0cd0872228f8"/>
+  </producedTypes>
+  <name>ГКСК_СинонимыТерминов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синонимы терминов глоссария</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Синоним термина глоссария</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Синонимы терминов глоссария</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ГКСК_СинонимыТерминов.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ГКСК_СинонимыТерминов.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="88d504bc-a351-415b-a6a1-487b6aff57d9">
+    <name>Термин</name>
+    <synonym>
+      <key>ru</key>
+      <value>Термин глоссария</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Глоссарий</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="a3f17e09-78ce-4a1b-b5f8-20a2201cba2e">
+    <name>ФормаЭлемента</name>
+  </forms>
+  <forms uuid="c8c520dc-b96c-4448-bef7-449a8732e4fe">
+    <name>ФормаСписка</name>
+  </forms>
+</mdclass:Catalog>

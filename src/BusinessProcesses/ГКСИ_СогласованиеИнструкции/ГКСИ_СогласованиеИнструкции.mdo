@@ -390,6 +390,75 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <tabularSections uuid="f3e49053-a03b-4c19-949c-6dfb9f6b9109">
+    <producedTypes>
+      <objectType typeId="29bbcd51-5cd0-438b-8cae-0ce3b4e07c3f" valueTypeId="e23cd5bb-ac87-402a-a008-341c527494e8"/>
+      <rowType typeId="309cbf5d-8d93-4175-912d-5dfd51b66a7e" valueTypeId="f1031229-2b58-4362-9312-7d3b5aea0b87"/>
+    </producedTypes>
+    <name>НесогласованныеШаги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Несогласованные шаги</value>
+    </synonym>
+    <attributes uuid="5e2902c6-ba07-4f68-b056-6b653657bc69">
+      <name>Шаг</name>
+      <synonym>
+        <key>ru</key>
+        <value>Шаг инструкции</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ДемонстрационныеСценарии</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="26b257ac-7e3d-49d1-82a5-8ed5efa75c44">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Пользователи</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="209f7be1-c237-49ff-8a1d-124ba5599ce5">
+      <name>Комментарий</name>
+      <synonym>
+        <key>ru</key>
+        <value>Комментарий</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="3144d872-8a98-41fa-80b6-ccea4db62106">
+      <name>ДатаЗамечания</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата замечания</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
   <forms uuid="27aa3ae0-1dad-43d3-9364-bef9c3e1fe39">
     <name>ФормаБизнесПроцесса</name>
   </forms>

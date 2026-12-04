@@ -11,8 +11,8 @@
     <usePurposes>Checked</usePurposes>
     <defaultLanguage>Checked</defaultLanguage>
     <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
     <logo>Extended</logo>
-    <defaultRoles>Extended</defaultRoles>
   </extension>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="cbda18a7-e928-4219-8dcd-f51798a71910"/>
   <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="ea973483-2e5e-42b6-99f0-e801d3494d28"/>
@@ -28,21 +28,24 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
-  <version>1.0.15.28</version>
+  <version>1.0.37.0</version>
   <defaultLanguage>Language.Русский</defaultLanguage>
   <logo/>
   <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
-  <languages uuid="23d480a9-8ba7-4d0d-aa71-792161cbbcff" extendedConfigurationObject="0663bf5b-bcba-4a40-a862-a0b3baa2d884">
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="23d480a9-8ba7-4d0d-aa71-792161cbbcff">
     <name>Русский</name>
     <objectBelonging>Adopted</objectBelonging>
-    <languageCode>ru</languageCode>
+    <extension xsi:type="mdclassExtension:LanguageExtension"/>
   </languages>
   <subsystems>Subsystem.ППГД_ПраваПрофилейГруппДоступа</subsystems>
   <subsystems>Subsystem.ГКСИ_ИнструкцииОписанияДемонстраций</subsystems>
   <subsystems>Subsystem.ГКСИ_РМ_РедакторMarkdown</subsystems>
-  <subsystems>Subsystem.ГКСК_ВерсииОбъектов</subsystems>
+  <subsystems>Subsystem.ГКСК_ДополнительныйИнструментарий</subsystems>
   <styleItems>StyleItem.ШрифтЗаголовкаВсплывающейГруппы</styleItems>
   <styleItems>StyleItem.ПоясняющийТекст</styleItems>
+  <styleItems>StyleItem.ТекстИнформационнойНадписи</styleItems>
+  <styleItems>StyleItem.ГиперссылкаЦвет</styleItems>
   <commonPictures>CommonPicture.ППГД_ОформлениеФлажки</commonPictures>
   <commonPictures>CommonPicture.ГКСИ_Markdown</commonPictures>
   <commonPictures>CommonPicture.ГКСИ_ВставитьКартинкуИзБуфера</commonPictures>
@@ -71,6 +74,9 @@
   <commonPictures>CommonPicture.ППГД_ИконкаПодсистемы</commonPictures>
   <commonPictures>CommonPicture.КоллекцияПиктограммКонструктораФормул</commonPictures>
   <commonPictures>CommonPicture.РасчетПоФормуле</commonPictures>
+  <commonPictures>CommonPicture.ДополнительныеРеквизитыСведения</commonPictures>
+  <commonPictures>CommonPicture.ИнформацияПоНедоступнымПолям</commonPictures>
+  <commonPictures>CommonPicture.ЗаполнитьПоШаблону</commonPictures>
   <roles>Role.ППГД_ОсновнаяРоль</roles>
   <roles>Role.ГКСИ_РедактированиеИнструкций</roles>
   <roles>Role.ГКСИ_ЧтениеИнструкций</roles>
@@ -119,17 +125,31 @@
   <commonModules>CommonModule.ГКСИ_Видео</commonModules>
   <commonModules>CommonModule.ГКСИ_СогласованиеИнструкцийСервер</commonModules>
   <commonModules>CommonModule.ГКСИ_ПочтовыеУведомленияСервер</commonModules>
+  <commonModules>CommonModule.ГКСИ_ПраваДоступаСервер</commonModules>
+  <commonModules>CommonModule.ГКСИ_ФайлыСценариевСервер</commonModules>
+  <commonModules>CommonModule.ГКСК_ОбъединениеЭлементовСервер</commonModules>
+  <commonModules>CommonModule.ОбсужденияСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.ГКСК_ЭмодзиОбсужденийКлиент</commonModules>
+  <commonModules>CommonModule.ГКСК_ЭмодзиОбсужденийВызовСервера</commonModules>
+  <commonModules>CommonModule.ГКСК_MarkdownКонвертер</commonModules>
+  <commonModules>CommonModule.ГКСК_ПерезаполнениеПоступленийСервер</commonModules>
   <xDTOPackages>XDTOPackage.ППГД_ПраваДоступа</xDTOPackages>
   <functionalOptions>FunctionalOption.ОграничиватьДоступНаУровнеЗаписей</functionalOptions>
   <definedTypes>DefinedType.ЗначениеДоступа</definedTypes>
   <definedTypes>DefinedType.Пользователь</definedTypes>
   <definedTypes>DefinedType.ВерсионируемыеДанные</definedTypes>
+  <definedTypes>DefinedType.ДенежнаяСуммаЛюбогоЗнака</definedTypes>
+  <definedTypes>DefinedType.РаспоряжениеНаПоступление</definedTypes>
+  <definedTypes>DefinedType.ОтправительПолучательТоваров</definedTypes>
   <commonCommands>CommonCommand.ППГД_ОткрытьЖурналРегистрации</commonCommands>
   <commandGroups>CommandGroup.РазделГлавное250_ОписанияПроцессов</commandGroups>
   <constants>Constant.ОграничиватьДоступНаУровнеЗаписей</constants>
   <commonForms>CommonForm.ГКСИ_MarkdownСинтаксис</commonForms>
   <commonForms>CommonForm.ГКСИ_ВыборТерминаГлоссария</commonForms>
   <commonForms>CommonForm.КонструкторФормул</commonForms>
+  <commonForms>CommonForm.ГКСК_ВыборЭмодзи</commonForms>
+  <catalogs>Catalog.ВидыНоменклатуры</catalogs>
+  <catalogs>Catalog.Глоссарий</catalogs>
   <catalogs>Catalog.ГруппыДоступа</catalogs>
   <catalogs>Catalog.ГКСИ_ФайлыИнструкций</catalogs>
   <catalogs>Catalog.ГруппыПользователей</catalogs>
@@ -139,15 +159,40 @@
   <catalogs>Catalog.ИдентификаторыОбъектовРасширений</catalogs>
   <catalogs>Catalog.Пользователи</catalogs>
   <catalogs>Catalog.ПрофилиГруппДоступа</catalogs>
-  <catalogs>Catalog.ВидыНоменклатуры</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ЗначенияСвойствОбъектовИерархия</catalogs>
+  <catalogs>Catalog.ЗначенияСвойствОбъектов</catalogs>
+  <catalogs>Catalog.Партнеры</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.НаправленияДеятельности</catalogs>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
+  <catalogs>Catalog.СкладскиеПомещения</catalogs>
+  <catalogs>Catalog.СкладскиеЯчейки</catalogs>
+  <catalogs>Catalog.КонтролируемыеПартии</catalogs>
+  <catalogs>Catalog.ГКСК_СинонимыТерминов</catalogs>
   <documents>Document.СписаниеБезналичныхДенежныхСредств</documents>
   <documents>Document.ЗаявкаНаРасходованиеДенежныхСредств</documents>
+  <documents>Document.ЗаказПоставщику</documents>
+  <documents>Document.ПриобретениеТоваровУслуг</documents>
+  <documents>Document.ПриходныйОрдерНаТовары</documents>
   <enums>Enum.СтатусыДемонстрационныхСценариев</enums>
   <enums>Enum.ТипыГруппДемонстрационныхСценариев</enums>
   <enums>Enum.СтатусыЗаявокНаРасходованиеДенежныхСредств</enums>
   <enums>Enum.ГКСИ_ВидыСогласованияИнструкций</enums>
   <enums>Enum.ГКСИ_РезультатыСогласованияИнструкций</enums>
+  <enums>Enum.ГКСК_СпособУдаленияДублей</enums>
+  <enums>Enum.ВариантыРасчетаЦенНаборов</enums>
+  <enums>Enum.ВариантыПредставленияНаборовВПечатныхФормах</enums>
+  <enums>Enum.ВариантыОформленияПродажи</enums>
+  <enums>Enum.ВариантыИспользованияХарактеристикНоменклатуры</enums>
+  <enums>Enum.НастройкиИспользованияСерийНоменклатуры</enums>
+  <enums>Enum.ТочностиУказанияСрокаГодности</enums>
+  <enums>Enum.ВариантОтбораДляКлючаЦен</enums>
+  <enums>Enum.СтатусыПриходныхОрдеров</enums>
+  <enums>Enum.СкладскиеОперации</enums>
+  <enums>Enum.СостоянияЗаполненияМногооборотнойТары</enums>
+  <enums>Enum.ХозяйственныеОперации</enums>
   <dataProcessors>DataProcessor.ППГД_ГенерацияГруппДоступа</dataProcessors>
   <dataProcessors>DataProcessor.ППГД_ПодборРолейДляПрофиляГруппДоступа</dataProcessors>
   <dataProcessors>DataProcessor.ППГД_ВыгрузкаЗагрузкаПрав</dataProcessors>
@@ -161,9 +206,16 @@
   <dataProcessors>DataProcessor.ГКСИ_РедакторMarkdownПример</dataProcessors>
   <dataProcessors>DataProcessor.ГКСК_ПросмотрВерсийОбъектов</dataProcessors>
   <dataProcessors>DataProcessor.ГКСК_СопоставлениеОплатПоЗаявкам</dataProcessors>
+  <dataProcessors>DataProcessor.ГКСК_ОбъединениеЭлементов</dataProcessors>
+  <dataProcessors>DataProcessor.ГКСК_УдалениеДублейПросмотрВерсий</dataProcessors>
+  <dataProcessors>DataProcessor.ГКСК_ГрупповоеИзменениеЗаписейРегистров</dataProcessors>
+  <dataProcessors>DataProcessor.ГКСК_ЗаменаДополнительныхРеквизитов</dataProcessors>
+  <dataProcessors>DataProcessor.ГКСК_ПерезаполнениеПоступлений</dataProcessors>
   <informationRegisters>InformationRegister.ППГД_ЖурналЗагрузки</informationRegisters>
   <informationRegisters>InformationRegister.ППГД_ПоляВЗапросахМодулей</informationRegisters>
   <informationRegisters>InformationRegister.ГКСИ_ГруппыСценариев</informationRegisters>
+  <informationRegisters>InformationRegister.ГКСК_ЖурналАвтопривязки</informationRegisters>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ДополнительныеРеквизитыИСведения</chartsOfCharacteristicTypes>
   <businessProcesses>BusinessProcess.ГКСИ_СогласованиеИнструкции</businessProcesses>
   <tasks>Task.ЗадачаИсполнителя</tasks>
 </mdclass:Configuration>
