@@ -14,4 +14,13 @@
   </extension>
   <useStandardCommands>true</useStandardCommands>
   <checkUnique>true</checkUnique>
+  <commands uuid="6a67cd8e-24f9-46ac-9b53-bf722e579522">
+    <name>ГКСК_СинонимыТермина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синонимы термина</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <representation>Auto</representation>
+  </commands>
 </mdclass:Catalog>
