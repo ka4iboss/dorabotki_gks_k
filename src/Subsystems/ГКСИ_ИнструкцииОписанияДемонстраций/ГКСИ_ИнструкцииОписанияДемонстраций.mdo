@@ -25,4 +25,5 @@
   <content>Enum.ГКСИ_РезультатыСогласованияИнструкций</content>
   <content>Task.ЗадачаИсполнителя</content>
   <content>Catalog.ГКСК_СинонимыТерминов</content>
+  <content>Catalog.Глоссарий</content>
 </mdclass:Subsystem>
