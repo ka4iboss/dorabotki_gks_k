@@ -155,7 +155,7 @@
 	СтрокиJS.Добавить("      var p=node.parentNode;");
 	СтрокиJS.Добавить("      while (p && p!==root){");
 	СтрокиJS.Добавить("        var tag=(p.tagName||'').toUpperCase();");
-	СтрокиJS.Добавить("        if (tag==='A'||tag==='CODE'||tag==='PRE'||tag==='SCRIPT'||tag==='STYLE') return NodeFilter.FILTER_REJECT;");
+	СтрокиJS.Добавить("        if (tag==='CODE'||tag==='PRE'||tag==='SCRIPT'||tag==='STYLE') return NodeFilter.FILTER_REJECT;");
 	СтрокиJS.Добавить("        if (p.classList && p.classList.contains('gksi-term')) return NodeFilter.FILTER_REJECT;");
 	СтрокиJS.Добавить("        p=p.parentNode;");
 	СтрокиJS.Добавить("      }");
@@ -429,9 +429,21 @@
 |    cursor: help;
 |    border-bottom: 1px dotted #4a90e2;
 |    color: inherit;
+|    position: relative;
 |}
 |.gksi-term:hover {
 |    background-color: #fffbe6;
+|}
+|/* Дублирующий блок подсказки: описание показывается и без нативного
+|   тултипа атрибута title. */
+|.gksi-term:hover::after {
+|    content: attr(title);
+|    position: absolute; left: 0; top: 100%; margin-top: 2px;
+|    min-width: 160px; max-width: 420px; padding: 4px 8px;
+|    background: #FFFFFF; color: #222222; border: 1px solid #B9C4D0;
+|    border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+|    white-space: pre-wrap; font-size: 9pt; line-height: 1.3;
+|    z-index: 10000; pointer-events: none;
 |}
 |/***** Ссылки на группы и шаги сценария [[Имя]] *****/
 |.gksi-link {
