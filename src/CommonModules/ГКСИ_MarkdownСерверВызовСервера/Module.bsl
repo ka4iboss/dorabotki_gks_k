@@ -140,7 +140,7 @@
 	СтильПодсветкиСинтаксиса=ТекстСтиляПодсветкиСинтаксиса(ВариантПодсветкиСинтаксиса);
 	СтильКартинок = ГКСИ_MarkdownПереопределяемый.СтильИзображений(ШиринаКартинок);
 	ТерминыJSON = ГКСИ_Глоссарий.ТерминыДляПревьюJSON(КодЯзыка);
-	ТекстБитойСсылки = НСтр("ru = 'Ссылка не найдена: %1'");
+	ТекстБитойСсылки = "Ссылка не найдена: %1";
 	Если ПустаяСтрока(СсылкиJSON) Тогда
 		СсылкиJSON = "[]";
 	КонецЕсли;
@@ -429,21 +429,9 @@
 |    cursor: help;
 |    border-bottom: 1px dotted #4a90e2;
 |    color: inherit;
-|    position: relative;
 |}
 |.gksi-term:hover {
 |    background-color: #fffbe6;
-|}
-|/* Дублирующий блок подсказки: описание показывается и без нативного
-|   тултипа атрибута title. */
-|.gksi-term:hover::after {
-|    content: attr(title);
-|    position: absolute; left: 0; top: 100%; margin-top: 2px;
-|    min-width: 160px; max-width: 420px; padding: 4px 8px;
-|    background: #FFFFFF; color: #222222; border: 1px solid #B9C4D0;
-|    border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,0.18);
-|    white-space: pre-wrap; font-size: 9pt; line-height: 1.3;
-|    z-index: 10000; pointer-events: none;
 |}
 |/***** Ссылки на группы и шаги сценария [[Имя]] *****/
 |.gksi-link {

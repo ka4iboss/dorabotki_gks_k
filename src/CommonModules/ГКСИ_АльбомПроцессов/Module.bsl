@@ -1345,19 +1345,8 @@
 		|pre code { border: 0; background: transparent; padding: 0; font-size: 9pt; }
 		|code { font-family: Consolas, 'Courier New', monospace; font-size: 9pt;
 		|       background-color: #f0f0f0; border-radius: 2px; padding: 1px 3px; }
-		|.gksi-term { border-bottom: 1px dashed #2a4d7a; cursor: help; color: inherit; position: relative; }
+		|.gksi-term { border-bottom: 1px dashed #2a4d7a; cursor: help; color: inherit; }
 		|.gksi-term:hover { background-color: #FFF8DC; }
-		|/* Дублирующий блок подсказки: описание показывается и без нативного
-		|   тултипа атрибута title. */
-		|.gksi-term:hover::after {
-		|    content: attr(title);
-		|    position: absolute; left: 0; top: 100%; margin-top: 2px;
-		|    min-width: 160px; max-width: 420px; padding: 4px 8px;
-		|    background: #FFFFFF; color: #222222; border: 1px solid #B9C4D0;
-		|    border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,0.18);
-		|    white-space: pre-wrap; font-size: 9pt; line-height: 1.3;
-		|    z-index: 10000; pointer-events: none;
-		|}
 		|.markdown-alert { padding: 8px 16px; margin: 4px 0 16px; border-left: 4px solid; border-radius: 4px; }
 		|.markdown-alert .markdown-alert-title { display: flex; align-items: center; gap: 6px; font-weight: 700; margin: 0 0 4px; font-size: 0.85em; }
 		|.markdown-alert .octicon { fill: currentColor; vertical-align: middle; }
